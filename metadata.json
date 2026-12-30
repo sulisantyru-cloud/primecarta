@@ -1,0 +1,6 @@
+{
+  "name": "QuitaCred — Solicitação de Carta de Quitação",
+  "description": "Plataforma financeira de regularização de débitos com confirmação de pagamento e solicitação opcional de emissão e envio da Carta de Quitação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
